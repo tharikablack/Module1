@@ -15,7 +15,55 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-Add Code here
+a = True
+b = False
+
+print("Value of a:", a)
+print("Value of b:", b)
+
+print("a and b:", a and b)
+print("a or b:", a or b)
+print("not a:", not a)
+
+print("True + True:", True + True)
+print("True + False:", True + False)
+print("False + False:", False + False)
 
 ## Output
+Value of a: True
+Value of b: False
+a and b: False
+a or b: True
+not a: False
+True + True: 2
+True + False: 1
+False + False: 0
 ## Result
+## **Ex 1: Datatypes – Boolean Expression Evaluation in Python**
+
+### **Aim**
+
+To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
+
+### **Program**
+
+```
+a = Trueb = Falseprint("Value of a:", a)print("Value of b:", b)print("a and b:", a and b)print("a or b:", a or b)print("not a:", not a)print("True + True:", True + True)print("True + False:", True + False)print("False + False:", False + False)
+```
+
+### **Output**
+
+```
+Value of a: True
+Value of b: False
+a and b: False
+a or b: True
+not a: False
+True + True: 2
+True + False: 1
+False + False: 0
+```
+
+### **Result**
+
+Thus, the Python program to evaluate Boolean and arithmetic expressions involving `True` and `False` was executed successfully, and the expected output was obtained.
